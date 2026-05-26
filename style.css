@@ -1,0 +1,145 @@
+/* ================= RESETEO GLOBAL ================= */
+* { /* Aplica a todos los elementos de la web */
+    margin: 0; /* Elimina márgenes externos por defecto */
+    padding: 0; /* Elimina márgenes internos por defecto */
+    box-sizing: border-box; /* Evita que el padding aumente el tamaño de las cajas */
+    font-family: system-ui, sans-serif; /* Usa la fuente nativa del sistema operativo */
+}
+
+body { /* Estilos del fondo de la pantalla */
+    background-color: #ffffff; /* Fondo blanco */
+    color: #333; /* Texto gris oscuro general */
+}
+
+/* ================= 1. HEADER ================= */
+.header {
+    background-color: #9061F9; /* Fondo morado */
+    color: white; /* Texto blanco */
+    padding: 1rem 4rem; /* Espaciado (arriba/abajo y lados) */
+    display: flex; /* FLEXBOX: Pone el logo y menú en fila */
+    justify-content: space-between; /* EJE X: Separa logo (izq) y menú (der) */
+    align-items: center; /* EJE Y: Centra los elementos verticalmente */
+}
+
+.nav-menu {
+    display: flex; /* FLEXBOX: Pone los enlaces en fila */
+    gap: 1.5rem; /* Separación exacta entre cada enlace */
+}
+
+.nav-menu a {
+    color: white; /* Enlaces blancos */
+    text-decoration: none; /* Quita el subrayado de los links */
+}
+
+/* ================= 2. HERO ================= */
+.hero {
+    padding: 4rem; /* Espaciado interno de la sección */
+    display: flex; /* FLEXBOX: Pone textos y foto en fila */
+    align-items: center; /* EJE Y: Centra verticalmente */
+    gap: 2rem; /* Separación entre el texto y la foto */
+}
+
+.hero-text {
+    flex: 1; /* Ocupa el 50% del ancho disponible */
+}
+
+.hero-text h1 { font-size: 3rem; margin-bottom: 1rem; } /* Título grande */
+.hero-text h1 span { color: #9061F9; } /* Pinta de morado una parte del título */
+.hero-text p { color: #6b7280; margin-bottom: 2rem; max-width: 400px; } /* Párrafo gris con ancho máximo */
+
+.hero-buttons {
+    display: flex; /* FLEXBOX: Pone los botones en fila */
+    gap: 1rem; /* Separación entre botones */
+}
+
+button {
+    padding: 0.75rem 1.5rem; /* Tamaño interno del botón */
+    border-radius: 5px; /* Bordes redondeados */
+    border: none; /* Quita el borde por defecto */
+    cursor: pointer; /* Cambia el cursor a "manita" */
+}
+.btn-primary { background-color: #9061F9; color: white; } /* Botón principal morado */
+.btn-secondary { background-color: white; color: #9061F9; border: 1px solid #9061F9; } /* Botón secundario blanco con contorno */
+
+.hero-image {
+    flex: 1; /* Ocupa el otro 50% del ancho disponible */
+}
+.hero-image img {
+    width: 100%; /* La foto no puede ser más ancha que su contenedor (evita desbordes) */
+    border-radius: 10px; /* Redondea la foto */
+    object-fit: cover; /* Recorta la foto sin aplastarla */
+}
+
+/* ================= 3. BENEFICIOS ================= */
+.beneficios {
+    background-color: #F3F0FF; /* Fondo lila clarito */
+    padding: 3rem 4rem; /* Espaciado interno */
+    display: flex; /* FLEXBOX: Pone las 3 columnas en fila */
+    justify-content: space-between; /* EJE X: Reparte las columnas uniformemente */
+}
+
+.beneficio-item {
+    display: flex; /* FLEXBOX: Pone el icono a la izquierda del texto */
+    align-items: center; /* EJE Y: Centra icono y texto */
+    gap: 1rem; /* Separación entre icono y texto */
+    flex: 1; /* Las 3 columnas miden exactamente lo mismo */
+}
+
+.icon {
+    background-color: #E0D4FC; /* Fondo del círculo */
+    width: 50px; height: 50px; /* Tamaño cuadrado fijo */
+    border-radius: 50%; /* Vuelve el cuadrado un círculo perfecto */
+    display: flex; /* FLEXBOX: Activa flex para centrar el emoji adentro */
+    justify-content: center; /* Centra el emoji horizontalmente */
+    align-items: center; /* Centra el emoji verticalmente */
+}
+
+/* ================= 4. PRODUCTOS ================= */
+.productos-section { padding: 4rem; } /* Espaciado de la sección */
+.section-title { text-align: center; margin-bottom: 3rem; } /* Centra el título principal */
+
+.productos {
+    display: flex; /* FLEXBOX: Pone las 4 tarjetas en fila */
+    gap: 2rem; /* Separación uniforme entre tarjetas */
+}
+
+.producto-card {
+    display: flex; /* FLEXBOX: Activa flex para ordenar el contenido de la tarjeta */
+    flex-direction: column; /* Cambia la dirección: de arriba hacia abajo (vertical) */
+    flex: 1; /* Las 4 tarjetas miden exactamente lo mismo de ancho */
+    border: 1px solid #e5e7eb; /* Marco gris de la tarjeta */
+    border-radius: 8px; /* Bordes curvos */
+    overflow: hidden; /* Corta las esquinas de la foto para que no tapen los bordes curvos */
+}
+
+.producto-card img {
+    width: 100%; /* La foto ocupa todo el ancho de la tarjeta */
+    height: 200px; /* Fija la altura para que todas las fotos midan lo mismo */
+    object-fit: cover; /* Evita que las fotos se deformen o estiren mal */
+}
+
+.card-content {
+    padding: 1.5rem; /* Margen interno para los textos */
+    display: flex; /* FLEXBOX: Para separar textos */
+    flex-direction: column; /* Apila título, precio y descripción */
+    gap: 0.5rem; /* Espacio entre los textos */
+}
+
+.precio { font-weight: bold; } /* Pone el precio en negritas */
+.desc { color: #6b7280; font-size: 0.85rem; } /* Pone la descripción en gris y pequeña */
+
+/* ================= 5. FOOTER ================= */
+.footer {
+    background-color: #1f2937; /* Fondo gris muy oscuro */
+    color: white; /* Texto blanco */
+    padding: 1.5rem 4rem; /* Espaciado interno */
+    display: flex; /* FLEXBOX: Pone los 3 bloques en fila */
+    justify-content: space-between; /* EJE X: Separa los 3 bloques de extremo a extremo */
+    align-items: center; /* EJE Y: Centra verticalmente */
+}
+
+.footer-center {
+    display: flex; /* FLEXBOX: Pone los enlaces de redes en fila */
+    gap: 1rem; /* Separación entre cada red social */
+}
+.footer-center a { color: white; text-decoration: none; } /* Enlaces blancos sin subrayado */
